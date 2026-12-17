@@ -1,27 +1,33 @@
 # Chukwuebuka Ijezue — academic website
 
-A static academic website hosted with GitHub Pages. It retains the original minimal layout, Segoe UI typography, white background, blue links, and circular profile photograph.
+A responsive, accessible academic website served directly by GitHub Pages. Built with plain HTML, CSS, and JavaScript; no framework, package installation, or build step is required.
 
-## Files
+## Pages and assets
 
-- `index.html`: academic profile, Ph.D. update, publications, teaching, and education.
-- `projects.html`: research and software projects in the original card layout.
-- `cv.html`: education, experience, skills, and resume links.
-- `assets/site.css`: original site styles, content formatting, and optional dark mode.
-- `assets/site.js`: light-by-default theme toggle, with saved visitor preferences.
-- `files/Chukwuebuka_Ijezue_Resume.pdf`: current resume.
-- `images/profile.jpg`: original profile photograph.
+- `index.html`: biography, research interests, updates, publications, teaching, and education.
+- `projects.html`: research and software projects with topic filters.
+- `cv.html`: education, experience, skills, and resume download.
+- `assets/site.css`: shared styles, responsive layout, dark mode, and print styles.
+- `assets/site.js`: theme preference and project filtering.
+- `files/Chukwuebuka_Ijezue_Resume.pdf`: the current resume, linked from the CV page.
+- `images/profile.jpg`: profile photograph.
 
-## Local preview
+## Preview locally
+
+From the repository root:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Open `http://localhost:8000`. No installation or build step is needed.
+Open `http://localhost:8000` in a browser.
 
-## Updating
+## Updating content
 
-Edit the relevant HTML directly. Keep the shared navigation and email links consistent across pages. Replace the resume at its existing path to preserve its links. Push updates to the repository's configured GitHub Pages branch to publish.
+Edit the relevant HTML page directly. The shared header, sidebar, and footer appear in all three pages, so keep those consistent when updating contact details or navigation. Replace the PDF at its existing path to update the resume without changing download links.
 
-The site opens in light mode unless a visitor has explicitly chosen dark mode. The header control saves that choice when local storage is available. Without JavaScript, the site remains in light mode and all content and navigation are available.
+The visitor's operating system sets the initial color theme. The header toggle overrides it and saves the choice in local storage when available. All content and navigation remain available without JavaScript; JavaScript adds theme controls and project filters.
+
+Publish through the repository's existing GitHub Pages configuration by pushing the updated files to its configured source branch. No separate hosting service is needed.
+
+Content was refreshed in December 2026 using the supplied resume. Publication titles, authors, and paper links were checked against arXiv and ACL Anthology. The EMCAD work is explicitly labeled as a preprint.
