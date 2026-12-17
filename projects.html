@@ -1,41 +1,338 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<title>Research &amp; Projects | Chukwuebuka Ijezue</title>
-<meta name="description" content="Research and software projects by Chukwuebuka Ijezue in natural language processing, medical imaging, quantum optimization, and security.">
-<link rel="canonical" href="https://ijezue.github.io/projects.html">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Research &amp; Projects | Chukwuebuka Ijezue">
-<meta property="og:description" content="Research and software projects by Chukwuebuka Ijezue in natural language processing, medical imaging, quantum optimization, and security.">
-<meta property="og:url" content="https://ijezue.github.io/projects.html">
-<meta property="og:image" content="https://ijezue.github.io/images/profile.jpg">
-<meta property="og:image:alt" content="Chukwuebuka Ijezue">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<script src="assets/site.js"></script>
-<link rel="stylesheet" href="assets/site.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Academic Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .project-card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: transform 0.3s ease;
+            border: 1px solid #e9ecef;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .project-title {
+            font-size: 1.5rem;
+            color: #2196F3;
+            margin-bottom: 1rem;
+        }
+
+        .project-description {
+            margin-bottom: 1.5rem;
+        }
+
+        .key-features {
+            margin-bottom: 1.5rem;
+        }
+
+        .key-features h4 {
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        .key-features ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .key-features li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .key-features li::before {
+            content: "•";
+            color: #2196F3;
+            position: absolute;
+            left: 0;
+        }
+
+        .skills-section {
+            margin-top: 1.5rem;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .skill-tag {
+            background: #e3f2fd;
+            color: #1976d2;
+            padding: 0.4rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        h2 {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 2rem;
+        }
+
+        .project-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .project-title-group {
+            flex-grow: 1;
+        }
+
+        .project-timeline {
+            font-size: 0.9rem;
+            color: #1976d2;
+            background: #e3f2fd;
+            padding: 0.4rem 0.8rem;
+            border-radius: 4px;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            .project-card {
+                padding: 1.5rem;
+            }
+
+            .project-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+        }
+    </style>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="shell header-inner">
-<a class="brand" href="index.html" aria-label="Chukwuebuka Ijezue — home"><span class="monogram" aria-hidden="true">CI</span><span>Chukwuebuka Ijezue</span></a>
-<div class="header-controls"><nav class="nav-links" aria-label="Main navigation"><a href="index.html">About</a><a href="index.html#research">Research</a><a href="projects.html" aria-current="page">Projects</a><a href="cv.html">CV</a></nav>
-<button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" hidden><svg class="moon-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg><svg class="sun-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span>Dark mode</span></button></div>
-</div></header>
-<div class="shell page-grid"><aside class="profile" aria-label="Academic profile">
-<div class="portrait-frame"><img class="portrait" src="images/profile.jpg" alt="Chukwuebuka Ijezue standing beside a painting" width="234" height="263"></div>
-<div class="profile-bio"><p class="profile-name">Chukwuebuka Ijezue</p><p class="profile-role">Ph.D. student · Computer Science</p><p class="profile-affiliation">Texas Tech University</p><p class="profile-location"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Lubbock, Texas</p></div>
-<div class="profile-links"><a href="mailto:cijezue@gmail.com"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a><a href="https://scholar.google.com/citations?user=QHDJoScAAAAJ&amp;hl=en"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-6 10 6-10 6L2 9Zm4 3v5c4 3 8 3 12 0v-5M22 9v8"/></svg>Google Scholar</a><a href="https://github.com/Ijezue"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4 1-4-2-6-2m12 4v-4a3.5 3.5 0 0 0-1-2.7c3-.4 6-1.5 6-6A4.7 4.7 0 0 0 18.7 5a4.4 4.4 0 0 0-.1-3s-1-.3-3.6 1.3a12 12 0 0 0-6 0C6.4 1.7 5.4 2 5.4 2A4.4 4.4 0 0 0 5.3 5 4.7 4.7 0 0 0 4 8.3c0 4.5 3 5.6 6 6A3.5 3.5 0 0 0 9 17v4"/></svg>GitHub</a><a href="https://www.linkedin.com/in/chukwuebuka-ijezue/"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7m0-10v.1M11 17v-7m0 3a3 3 0 0 1 6 0v4"/></svg>LinkedIn</a></div>
-<p class="profile-note">AI safety · Language models<br>Evaluation · Machine learning</p>
-</aside><main class="content" id="main" tabindex="-1">
-<p class="eyebrow">Research &amp; implementation</p><h1>Selected projects</h1><p class="intro">Exploring ideas through experiments and code.</p><p class="body-copy">A selection of research and software projects across language models, computer vision, quantum computing, and security. See <a href="index.html#publications">publications and preprints</a> for the associated papers.</p>
-<div class="filter-bar" data-project-filters role="group" aria-label="Filter projects by topic" hidden><button type="button" class="filter-button" data-filter="all" aria-pressed="true">All projects</button><button type="button" class="filter-button" data-filter="language" aria-pressed="false">Language &amp; AI</button><button type="button" class="filter-button" data-filter="vision" aria-pressed="false">Vision</button><button type="button" class="filter-button" data-filter="systems" aria-pressed="false">Systems &amp; security</button></div>
-<p class="result-count" data-project-count aria-live="polite" aria-atomic="true" hidden></p>
-<div><article class="project" data-category="language"><div class="project-meta"><span class="project-category">Natural language processing</span><span>Mar–May 2025</span></div><h2>Hope classification in textual data</h2><p>Compared transformer models for identifying expressions of hope in text, including binary classification and more detailed hope categories. The study connects language modeling with emotion analysis.</p><ul class="interest-list"><li>Python</li><li>BERT</li><li>DeBERTa</li><li>GPT-2</li></ul><div class="paper-links"><a href="https://arxiv.org/abs/2511.12874">Paper</a><a href="https://github.com/Ijezue/Hope-Classification-in-Textual-Data">Code</a></div></article><article class="project" data-category="vision"><div class="project-meta"><span class="project-category">Medical image analysis</span><span>Aug–Dec 2024</span></div><h2>Brain tumor segmentation with EMCAD</h2><p>Investigated efficient multi-scale convolutional attention decoding for segmenting brain tumors in MRI scans from 369 patients in the BraTS 2020 dataset. This exploratory work is available as a preprint.</p><ul class="interest-list"><li>Python</li><li>Computer vision</li><li>EMCAD</li><li>BraTS 2020</li></ul><div class="paper-links"><a href="https://arxiv.org/abs/2509.05431">Preprint</a></div></article><article class="project" data-category="systems"><div class="project-meta"><span class="project-category">Quantum optimization</span><span>Jan–May 2025</span></div><h2>Benchmarking QAOA on NP-hard problems</h2><p>A group research project benchmarking the Quantum Approximate Optimization Algorithm on Max-Cut, knapsack, and traveling salesperson problems. Explored hybrid quantum-classical optimization and comparisons with classical methods.</p><ul class="interest-list"><li>Python</li><li>Qiskit</li><li>QAOA</li><li>Quantum computing</li></ul><div class="paper-links"><a href="https://github.com/gzquse/DEAL_QUBO">Code</a></div></article><article class="project" data-category="language"><div class="project-meta"><span class="project-category">Retrieval &amp; language models</span><span>Nov–Dec 2024</span></div><h2>Console-based retrieval-augmented generation</h2><p>Built a console application combining document retrieval with language generation to produce context-aware responses grounded in retrieved information.</p><ul class="interest-list"><li>Python</li><li>RAG</li><li>Transformers</li><li>Information retrieval</li></ul><div class="paper-links"><a href="https://github.com/Ijezue/Console-based-Retrieval-Augmented-Generation-RAG-application">Code</a></div></article><article class="project" data-category="language"><div class="project-meta"><span class="project-category">Speech &amp; accessibility</span><span>Apr–May 2025</span></div><h2>Twitter / X video transcriber</h2><p>Developed a tool for extracting spoken content from Twitter / X videos, bringing together video processing and speech-to-text transcription for accessibility and analysis.</p><ul class="interest-list"><li>Python</li><li>Speech recognition</li><li>FFmpeg</li></ul><div class="paper-links"><a href="https://github.com/Ijezue/Twitter-or-X-Video-Transcriber">Code</a></div></article><article class="project" data-category="systems"><div class="project-meta"><span class="project-category">Security &amp; cryptography</span><span>Feb–Mar 2024</span></div><h2>Secure key exchange with AES and RSA</h2><p>Implemented a secure communication project combining RSA-based key exchange with AES encryption, including key generation and management.</p><ul class="interest-list"><li>Java</li><li>Cryptography</li><li>AES</li><li>RSA</li></ul><div class="paper-links"><a href="https://github.com/Ijezue/Secure-key-exchange-AES-and-RSA">Code</a></div></article></div>
-<section class="section contact-block"><h2>More on GitHub</h2><p>Browse my repositories for source code and implementation details.</p><a href="https://github.com/Ijezue">github.com/Ijezue</a></section>
-</main></div>
-<footer class="site-footer"><div class="shell footer-inner"><span>© 2026 Chukwuebuka Ijezue</span><span>Updated December 2026 · <a href="mailto:cijezue@gmail.com">Get in touch</a></span></div></footer>
+    <div class="container">
+        <h2>Projects</h2>
+
+	<!-- Benchmarking NP-hard problems with QAO -->
+        <div class="project-card">
+            <div class="project-header">
+                <div class="project-title-group">
+                    <h3 class="project-title"><a href="https://github.com/gzquse/DEAL_QUBO">Benchmarking NP-hard problems with QAOA</a></h3>
+                </div>
+                <span class="project-timeline">Jan 2025 - May 2025</span>
+            </div>
+            <div class="project-description">
+                <p>A group research project assessing the effectiveness of the Quantum Approximate Optimization Algorithm (QAOA) in solving canonical NP-hard problems, including Knapsack, MAXCUT, and the Traveling Salesman Problem (TSP).</p>
+            </div>
+            <div class="key-features">
+                <h4>Key Features</h4>
+                <ul>
+                    <li>Implementation of QAOA on small-scale problems</li>
+                    <li>Hybrid quantum-classical optimization</li>
+                    <li>Benchmarking against classical algorithms</li>
+                    <li>Analysis of convergence and performance on IBM hardware</li>
+                </ul>
+            </div>
+            <div class="skills-section">
+                <h4>Technologies & Skills</h4>
+                <div class="skills-grid">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Qiskit</span>
+                    <span class="skill-tag">Quantum Computing</span>
+                    <span class="skill-tag">IBM Quantum Hardware</span>
+                    <span class="skill-tag">Research</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Hope Classification in Textual Data -->
+        <div class="project-card">
+            <div class="project-header">
+                <div class="project-title-group">
+                    <h3 class="project-title"><a href="https://github.com/Ijezue/Hope-Classification-in-Textual-Data">Hope Classification in Textual Data</a></h3>
+                </div>
+                <span class="project-timeline">Mar 2025 - May 2025</span>
+            </div>
+            <div class="project-description">
+                <p>A machine learning project focused on classifying hope in textual data, aimed at understanding emotional tones for applications in mental health and social analysis.</p>
+            </div>
+            <div class="key-features">
+                <h4>Key Features</h4>
+                <ul>
+                    <li>Text Preprocessing and Feature Extraction</li>
+                    <li>Hope Sentiment Classification Model</li>
+                    <li>Evaluation Metrics for Model Performance</li>
+                    <li>Data Visualization for Insights</li>
+                </ul>
+            </div>
+            <div class="skills-section">
+                <h4>Technologies & Skills</h4>
+                <div class="skills-grid">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Natural Language Processing</span>
+                    <span class="skill-tag">Transformer Models</span>
+                    <span class="skill-tag">Data Visualization</span>
+                </div>
+            </div>
+        </div>
+
+	 <!-- Twitter or X Video Transcriber -->
+        <div class="project-card">
+            <div class="project-header">
+                <div class="project-title-group">
+                    <h3 class="project-title"><a href="https://github.com/Ijezue/Twitter-or-X-Video-Transcriber">Twitter or X Video Transcriber</a></h3>
+                </div>
+                <span class="project-timeline">Apr 2025 - May 2025</span>
+            </div>
+            <div class="project-description">
+                <p>A tool designed to transcribe videos from Twitter/X /X, enabling users to extract and analyze spoken content for accessibility and data analysis.</p>
+            </div>
+            <div class="key-features">
+                <h4>Key Features</h4>
+                <ul>
+                    <li>Video Download and Preprocessing</li>
+                    <li>Speech-to-Text Conversion</li>
+                    <li>Transcription Storage and Export</li>
+                    <li>Integration with Twitter/X API</li>
+                </ul>
+            </div>
+            <div class="skills-section">
+                <h4>Technologies & Skills</h4>
+                <div class="skills-grid">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Speech Recognition</span>
+                    <span class="skill-tag">Twitter/X API</span>
+                    <span class="skill-tag">FFmpeg</span>
+                    <span class="skill-tag">Data Processing</span>
+                    <span class="skill-tag">File Handling</span>
+                    <span class="skill-tag">API Integration</span>
+                </div>
+            </div>
+        </div>
+
+	<!-- Advanced Brain Segmentation Using EMCAD -->
+        <div class="project-card">
+            <div class="project-header">
+                <div class="project-title-group">
+                    <h3 class="project-title"><a href="https://arxiv.org/abs/2509.05431">Advanced Brain Segmentation Using EMCAD</a></h3>
+                </div>
+                <span class="project-timeline">Aug 2024 - Dec 2024</span>
+            </div>
+            <div class="project-description">
+                <p>Created a CNN-based model using EMCAD to improve brain tumor boundary detection and assist clinical diagnostics.</p>
+            </div>
+            <div class="key-features">
+                <h4>Key Features</h4>
+                <ul>
+                    <li>Processed medical imaging datasets for model training</li>
+                    <li>Built and tuned CNN architecture</li>
+                    <li>Validated model accuracy in collaboration with medical professionals</li>
+                </ul>
+            </div>
+            <div class="skills-section">
+                <h4>Technologies & Skills</h4>
+                <div class="skills-grid">
+                    <span class="skill-tag">Data Preprocessing</span>
+                    <span class="skill-tag">EMCAD</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">CNN</span>
+                    <span class="skill-tag">Medical Imaging</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Console-based Retrieval-Augmented Generation (RAG) Application -->
+        <div class="project-card">
+            <div class="project-header">
+                <div class="project-title-group">
+                    <h3 class="project-title"><a href="https://github.com/Ijezue/Console-based-Retrieval-Augmented-Generation-RAG-application">Console-based Retrieval-Augmented Generation (RAG) Application</a></h3>
+                </div>
+                <span class="project-timeline">Nov 2024 - Dec 2024</span>
+            </div>
+            <div class="project-description">
+                <p>A console-based application leveraging Retrieval-Augmented Generation to provide context-aware responses by combining information retrieval and text generation.</p>
+            </div>
+            <div class="key-features">
+                <h4>Key Features</h4>
+                <ul>
+                    <li>Document Retrieval System</li>
+                    <li>Context-aware Text Generation</li>
+                    <li>Efficient Query Processing</li>
+                </ul>
+            </div>
+            <div class="skills-section">
+                <h4>Technologies & Skills</h4>
+                <div class="skills-grid">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Transformers</span>
+                    <span class="skill-tag">Natural Language Processing</span>
+                    <span class="skill-tag">Information Retrieval</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Secure Key Exchange AES and RSA -->
+        <div class="project-card">
+            <div class="project-header">
+                <div class="project-title-group">
+                    <h3 class="project-title"><a href="https://github.com/Ijezue/Secure-key-exchange-AES-and-RSA">Secure Key Exchange AES and RSA</a></h3>
+                </div>
+                <span class="project-timeline">Feb 2024 - Mar 2024</span>
+            </div>
+            <div class="project-description">
+                <p>A cybersecurity project implementing secure key exchange using AES and RSA algorithms to ensure encrypted communication between parties.</p>
+            </div>
+            <div class="key-features">
+                <h4>Key Features</h4>
+                <ul>
+                    <li>RSA-based Key Exchange</li>
+                    <li>AES Encryption for Data Security</li>
+                    <li>Secure Communication Protocol</li>
+                    <li>Key Generation and Management</li>
+                </ul>
+            </div>
+            <div class="skills-section">
+                <h4>Technologies & Skills</h4>
+                <div class="skills-grid">
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">Cryptography</span>
+                    <span class="skill-tag">AES & RSA</span>
+                    <span class="skill-tag">Cybersecurity</span>
+                    <span class="skill-tag">Key Management</span>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
+
 </html>
