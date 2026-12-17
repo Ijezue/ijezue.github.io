@@ -1,0 +1,51 @@
+/* These additions preserve the original light-mode design. */
+:root { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+[hidden] { display: none !important; }
+.nav-links { align-items: center; }
+.theme-toggle {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #666;
+    font: inherit;
+    cursor: pointer;
+}
+.theme-toggle:hover { color: #2196f3; }
+.theme-toggle:focus-visible { outline: 2px solid #2196f3; outline-offset: 5px; }
+.theme-control { display: flex; justify-content: flex-end; margin-bottom: 1rem; }
+.recent-updates, .publications { margin-top: 2rem; }
+.publication-entry h3 { font-size: 1.05rem; line-height: 1.6; margin-bottom: .35rem; }
+.publication-entry p { margin-bottom: .35rem; }
+.publication-meta { color: #666; }
+.updates-list { list-style: none; }
+.updates-list li { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 1rem; line-height: 1.8; }
+.updates-list time { color: #666; }
+
+[data-theme="dark"] body { background-color: #181a1b; color: #e6e6e6; }
+[data-theme="dark"] .name-title,
+[data-theme="dark"] .main-content h2,
+[data-theme="dark"] h2,
+[data-theme="dark"] .social-link,
+[data-theme="dark"] .key-features h4 { color: #e6e6e6; }
+[data-theme="dark"] .nav-links a,
+[data-theme="dark"] .theme-toggle,
+[data-theme="dark"] .interests,
+[data-theme="dark"] .updates-list time,
+[data-theme="dark"] .publication-meta { color: #b8b8b8; }
+[data-theme="dark"] a,
+[data-theme="dark"] .highlight-link,
+[data-theme="dark"] .project-title { color: #80c6ff; }
+[data-theme="dark"] .social-link.github i { color: #e6e6e6; }
+[data-theme="dark"] .social-link:hover,
+[data-theme="dark"] .project-card { background-color: #242729; border-color: #3c4144; }
+[data-theme="dark"] .skill-tag,
+[data-theme="dark"] .project-timeline { background-color: #20374a; color: #a3d5ff; }
+
+@media (max-width: 768px) {
+    nav { flex-wrap: wrap; gap: 1rem; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+}
+@media (max-width: 480px) {
+    .updates-list li { grid-template-columns: 1fr; gap: .25rem; }
+}

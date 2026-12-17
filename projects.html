@@ -1,8 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <script src="assets/theme.js"></script>
     <title>Projects - Academic Portfolio</title>
     <style>
         * {
@@ -138,9 +140,11 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="assets/theme.css">
 </head>
 <body>
     <div class="container">
+        <div class="theme-control"><button type="button" class="theme-toggle" data-theme-toggle aria-label="Dark mode" aria-pressed="false" hidden>Dark mode</button></div>
         <h2>Projects</h2>
 
 	<!-- Benchmarking NP-hard problems with QAO -->

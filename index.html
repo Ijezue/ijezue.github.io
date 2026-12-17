@@ -1,8 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <script src="assets/theme.js"></script>
     <title>Ijezue Chukwuebuka - Academic Profile</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <style>
@@ -214,6 +216,7 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="assets/theme.css">
 </head>
 <body>
     <div class="container">
@@ -221,7 +224,8 @@
             <a href="index.html" class="name-title">Ijezue Chukwuebuka</a>
             <div class="nav-links">
                 <a href="projects.html">Projects</a>
-                <a href="files/Chukwuebuka_Ijezue_Resume.pdf" target="_blank">CV</a>
+                <a href="cv.html">CV</a>
+                <button type="button" class="theme-toggle" data-theme-toggle aria-label="Dark mode" aria-pressed="false" hidden>Dark mode</button>
             </div>
         </nav>
 
@@ -255,17 +259,34 @@
             <div class="main-content">
                 <h2>About me</h2>
                 <div class="content-block">
-                    <p>I recently completed my Master’s in Computer Science at <a href="https://www.ttu.edu" class="highlight-link" target="_blank">Texas Tech University</a>, where I've developed a strong foundation in artificial intelligence, cybersecurity, and cyber-physical systems. I also had the opportunity of working on benchmarking hard computing problems on quantum computers. Currently, my research focuses on AI safety and trustworthiness, reinforcement learning, and the use of large language models as evaluators.</p>
-                </div>
-
-                <div class="content-block">
-                    <p>My academic and research journey bridges software and hardware systems with real-world applications. I have an undergraduate degree in Mechatronics Engineering, where I began working on hardware-intensive projects. As a reference, for my undergraduate thesis, I designed and constructed a waste plastic bottle-picking UAV, combining engineering concepts and microcontroller programming. Furthermore, during my master’s degree, I have had the opportunity to work on projects and research that combine this practical foundation with computational depth, one of which is medical image classification using EMCAD [Efficient Multi-scale Convolutional Attention Decoding for Medical Image Segmentation].</p>
-                </div>
-
-
-                <div class="content-block">
+                    <p>I’m a first-year Ph.D. student in Computer Science at Texas Tech University, where I’m advised by <a href="https://www.depts.ttu.edu/cs/faculty/abdul_serwadda/index.php" class="highlight-link" target="_blank" rel="noopener">Professor Abdul Serwadda</a>. I have a background in applied machine learning, data analysis, and large language model evaluation, including work on how language models assess student work and how their safeguards hold up under red teaming.</p>
+                    <p>More recently, my research has shifted toward AI security. I’m currently exploring liveness detection and air-gapped systems, and I’m interested in how hardware can help protect systems against emerging threats involving AI agents.</p>
+                    <p>I earned my M.S. in Computer Science from Texas Tech University in 2025 and my B.Eng. in Mechatronics Engineering from Bells University of Technology.</p>
                     <p>On a personal note, I enjoy playing chess, working my way through the Wheel of Time book series, and experimenting with Canva templates.</p>
                 </div>
+
+                <section class="recent-updates" aria-labelledby="updates-title">
+                    <h2 id="updates-title">Recent updates</h2>
+                    <ul class="updates-list">
+                        <li><time datetime="2026-08">August 2026</time><span>Started my Ph.D. in Computer Science at Texas Tech University.</span></li>
+                    </ul>
+                </section>
+
+                <section class="publications" id="publications" aria-labelledby="publications-title">
+                    <h2 id="publications-title">Publications</h2>
+                    <article class="content-block publication-entry">
+                        <h3><a href="https://arxiv.org/abs/2511.12874" class="highlight-link">Classification of Hope in Textual Data using Transformer-Based Models</a></h3>
+                        <p class="publication-authors"><strong>Chukwuebuka Fortunate Ijezue</strong>, Tania-Amanda Fredrick Eneye, and Maaz Amjad</p>
+                        <p class="publication-meta">IberLEF 2025 · First author · Extended version on arXiv</p>
+                        <p><a href="https://arxiv.org/pdf/2511.12874" class="highlight-link">PDF</a></p>
+                    </article>
+                    <article class="content-block publication-entry">
+                        <h3><a href="https://aclanthology.org/2025.bea-1.35/" class="highlight-link">Advances in Auto-Grading with Large Language Models: A Cross-Disciplinary Survey</a></h3>
+                        <p class="publication-authors">Tania Amanda Nkoyo Frederick Eneye, <strong>Chukwuebuka Fortunate Ijezue</strong>, Ahmad Imam Amjad, Maaz Amjad, Sabur Butt, and Gerardo Castañeda-Garza</p>
+                        <p class="publication-meta">BEA Workshop at ACL 2025</p>
+                        <p><a href="https://aclanthology.org/2025.bea-1.35.pdf" class="highlight-link">PDF</a></p>
+                    </article>
+                </section>
             </div>
         </div>
     </div>
